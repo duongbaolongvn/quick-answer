@@ -1,0 +1,4 @@
+#!/bin/bash
+cd "$(dirname "$0")/../../.."
+source venv/bin/activate
+exec arch -arm64 python -u quick_answer.py >> /tmp/quickanswer.log 2>&1
